@@ -7,6 +7,8 @@
   WORLD CHAMPIONSHIP, GRAND PRIX and related marks are trade marks of Formula One Licensing B.V.
 - **You need your own F1 TV account with a paid subscription.** PitWall signs in on F1's official page and plays
   only what your subscription includes. It never sees your password.
+- **PitWall is made for F1 TV Premium.** On F1 TV Pro only one live video plays at a time, so onboards beside the
+  main feed will probably not load. F1 TV Access has no live sessions and no onboards.
 - **This is not a tool to watch Formula 1 illegally.** It does not unlock, copy, record or share anything. Without
   a valid F1 TV subscription it plays nothing.
 
