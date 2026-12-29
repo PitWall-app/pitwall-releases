@@ -45,6 +45,10 @@ all in sync, on one monitor or several.
 
 *Home: every weekend of the season, with the circuit for each.*
 
+![Layouts: your own layouts and the templates for your monitors](screenshots/pitwall-layouts.png)
+
+*Layouts: your own layouts, and templates worked out for the monitors you have connected.*
+
 ![The layout editor](screenshots/pitwall-editor.png)
 
 *The layout editor: pick widgets and place them per monitor.*
